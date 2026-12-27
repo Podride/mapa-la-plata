@@ -1,0 +1,29 @@
+{
+ "name": "Mapa La Plata",
+ "short_name": "Mapa LP",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#EDEAE3",
+ "theme_color": "#EDEAE3",
+ "lang": "es-AR",
+ "description": "Mapa offline del partido de La Plata con recorridos de varias paradas.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
